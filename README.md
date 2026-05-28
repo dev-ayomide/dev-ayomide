@@ -10,7 +10,6 @@ hey there 👋 — I'm
 **Software Engineer · AI Builder · Emerging Markets Lens**
 
 CS undergrad @ Redeemer's University, Nigeria (First Class, 4.92 GPA) |
-Currently Frontend Engineer at [Platnova](https://platnova.co) (fintech)
 
 [![X](https://img.shields.io/badge/@dev__ayomide-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dev_ayomide)
 [![LinkedIn](https://img.shields.io/badge/taiwoayomide-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taiwoayomide/)
@@ -25,7 +24,6 @@ Currently Frontend Engineer at [Platnova](https://platnova.co) (fintech)
 
 I build full-stack products fast — invoicing tools, WhatsApp AI agents, DeFi protocols, motion-design platforms — and write about navigating software engineering in the AI era.
 
-- 🏗 **Currently:** Frontend Engineer at [Platnova](https://platnova.co) — building KYB flows, payout systems, and platform infrastructure
 - 🎓 **Studying:** Computer Science, Redeemer's University Nigeria (expected 2027)
 - 🏆 **Awards:** Arbitrum Builders Bounty winner · Canton Construct Top 10 · 2nd place Interswitch × Enyata Buildathon
 - ✍️ **Writing:** ["Thriving in the AI Era"](https://substack.com/@devayomide) — practical essays on AI tools, career, and building in the open
