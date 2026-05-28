@@ -2,9 +2,11 @@
   <img src="https://komarev.com/ghpvc/?username=dev-ayomide&style=flat-square&color=blue" alt="Profile views" />
 </div>
 
-# Taiwo Ayomide
+<br>
 
-**Software Engineer · AI Builder · Fintech & Blockchain**
+> *Welcome to my little corner of GitHub.*
+
+# Hey, I'm Ayomide Taiwo 👋
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white)](https://devayomide.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dev-ayomide)
@@ -13,27 +15,31 @@
 [![Resume](https://img.shields.io/badge/Resume-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1BicAuOWUK2YknSWKXwVNnSD1Q3FBCj3k/view)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/dev_ayomide)
 
----
+I'm an engineer who enjoys building real-world stuff that actually solves problems, and making sure it looks and feels great. Outside of that, I compete at hackathons, ship side projects, and write about building software in an era where AI is changing everything.
 
-```
-Currently  →  Building products that scale.
-Learning   →  Agentic engineering, LangChain orchestration, DeFi protocols
-Writing    →  Thriving in the AI Era (Substack · X · Medium)
-Open to    →  bounties, hackathons, and ambitious collaborations
-```
-
+My focus is the intersection of **AI, fintech, and emerging markets**. There's so much unsolved here, and I think software is one of the most powerful tools we have to close those gaps.
 
 ---
 
-## About
+```
+Currently  →  Building Campor, and other products
+Learning   →  Agentic engineering, How to ship faster with AI
+Writing    →  Thriving in the AI Era · Substack · X · Medium
+Open to    →  bounties, hackathons, collaborations
+```
 
-Outside work I ship full products at hackathons, release open-source tooling for Hedera, and write about what it actually means to build software in an AI-native world.
+---
 
-I care deeply about emerging markets, financial access, and making complex systems feel simple to the people who use them.
+## A bit more about me
 
-- 🤝 **Open to** bounties, hackathons, and ambitious collaborations
-- 💬 **Ask me about** Next.js, TypeScript, AI agents, DeFi, Hedera, building in public
-- 🎓 **Cowrywise Financial Literacy Ambassador** · RUNACOS member
+- I've competed in **6+ hackathons** across AI, blockchain, and web — and placed in most of them
+- I write a series called **Thriving in the AI Era** — practical, honest takes on building and growing as an engineer right now
+- I like working on hard problems, especially ones that matter to people who've been underserved by technology
+
+If you're building something ambitious — or just want to talk shop — I'm always open to a conversation.
+
+- 💬 Ask me about **Next.js, TypeScript, AI agents, building in public**
+- 🤝 Open to **bounties, hackathons, and collab**
 
 ---
 
@@ -41,10 +47,10 @@ I care deeply about emerging markets, financial access, and making complex syste
 
 | # | Hackathon | Result |
 |---|---|---|
-| 6 | **Interswitch × Enyata Buildathon** — Fusion (AI motion design tool, with Daniel) | 🥈 2nd Place |
+| 6 | **Interswitch × Enyata Buildathon** — Fusion (AI motion design tool) | 🥈 2nd Place |
 | 5 | **RUNACOSS Web Design Contest** | 🥇 1st Place |
 | 4 | **DATICAN AI in Medicine Competition** | 🥈 2nd Place |
-| 3 | **Canton Construct Ideathon 2025** | 🏅 Top 10 Winner |
+| 3 | **Canton Construct Ideathon 2025** | 🏅 Top 10 |
 | 2 | **Hedera Origin Bounty** (DoraHacks) + **Arbitrum Builders Bounty** (Stackup × Arbitrum) | 🏅 Bounty Winner |
 | 1 | **StackUp September Coding Challenge** (AngelHack) | 🏅 10th Place |
 
@@ -52,7 +58,9 @@ I care deeply about emerging markets, financial access, and making complex syste
 
 ## Tech Stack
 
-**Frontend**
+<details>
+<summary><b>Frontend</b></summary>
+<br>
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -61,7 +69,11 @@ I care deeply about emerging markets, financial access, and making complex syste
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 
-**Backend & AI**
+</details>
+
+<details>
+<summary><b>Backend & AI</b></summary>
+<br>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -69,30 +81,24 @@ I care deeply about emerging markets, financial access, and making complex syste
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Blockchain**
+</details>
 
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-
-**Tools**
+<details>
+<summary><b>Tools</b></summary>
+<br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Taiwo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dev-ayomide&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ayomide&layout=compact&theme=default&hide_border=true)
-
-</div>
+</details>
 
 ---
 
-<div align="center">
-  <sub>Building in public · Lagos, Nigeria 🇳🇬</sub>
-</div>
+## Find me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white)](https://devayomide.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dev-ayomide)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taiwoayomide/)
+[![X](https://img.shields.io/badge/@dev__ayomide-000?style=flat-square&logo=x&logoColor=white)](https://x.com/dev_ayomide)
+[![Resume](https://img.shields.io/badge/Resume-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1BicAuOWUK2YknSWKXwVNnSD1Q3FBCj3k/view)
+[![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/dev_ayomide)
