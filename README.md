@@ -12,7 +12,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dev-ayomide)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taiwoayomide/)
 [![X](https://img.shields.io/badge/@dev__ayomide-000?style=flat-square&logo=x&logoColor=white)](https://x.com/dev_ayomide)
-[![Resume](https://img.shields.io/badge/Resume-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1BicAuOWUK2YknSWKXwVNnSD1Q3FBCj3k/view)
+[![Resume](https://img.shields.io/badge/Resume-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1AJUTvP2bwiZaCyw0V8A8U0zkwSEMDftL/view?usp=sharing)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/dev_ayomide)
 
 I'm an engineer who enjoys building real-world stuff that actually solves problems, and making sure it looks and feels great. Outside of that, I compete at hackathons, ship side projects, and write about building software in an era where AI is changing everything.
