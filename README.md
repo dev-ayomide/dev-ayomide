@@ -32,7 +32,7 @@ Open to    →  bounties, hackathons, collaborations
 
 ## A bit more about me
 
-- I've competed in **6+ hackathons** across AI, blockchain, and web — and placed in most of them
+- I've competed in **7+ hackathons** across AI, blockchain, and web — and placed in most of them
 - I write a series called **Thriving in the AI Era** — practical, honest takes on building and growing as an engineer right now
 - I like working on hard problems, especially ones that matter to people who've been underserved by technology
 
@@ -47,6 +47,7 @@ If you're building something ambitious — or just want to talk shop — I'm alw
 
 | # | Hackathon | Result |
 |---|---|---|
+| 7 | **[Netlify Unwrapped 2026](https://www.netlify.com/unwrapped/showcase/)** — [The Daily Diff](https://daily-diff.netlify.app) (a crossword made from your team's commits) | 🥈 2nd Place Overall |
 | 6 | **Interswitch × Enyata Buildathon** — Fusion (AI motion design tool) | 🥈 2nd Place |
 | 5 | **RUNACOSS Web Design Contest** | 🥇 1st Place |
 | 4 | **DATICAN AI in Medicine Competition** | 🥈 2nd Place |
